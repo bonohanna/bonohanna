@@ -1,6 +1,6 @@
-<svg xmlns='http://www.w3.org/2000/svg' font-family='Consolas,"Courier New",monospace' width='1020px' height='756px' font-size='16px'>
+<svg xmlns='http://www.w3.org/2000/svg' font-family='Consolas,"Courier New",monospace' width='1190px' height='756px' font-size='16px'>
 <style>.k{fill:#ffa657;font-weight:bold}.v{fill:#a5d6ff}.h{fill:#3fb950;font-weight:bold}.s{fill:#616e7f}.a{fill:#c9d1d9}text,tspan{white-space:pre}</style>
-<rect width='1020px' height='756px' fill='#161b22' rx='15'/>
+<rect width='1190px' height='756px' fill='#161b22' rx='15'/>
 <text class='a'>
 <tspan x='18' y='34'>xI,)/(tnnuuuj/{_&lt;iiiI;:,,,"^"^^``````^:;IIII;IIIIll!!iii</tspan>
 <tspan x='18' y='54'>a(~\fnurrnj)?~&lt;&gt;iilI;:,,,""^^^^``''''''''^l+?[[[[[[[[[[]</tspan>
@@ -41,22 +41,24 @@
 </text>
 <text>
 <tspan class='h' x='550' y='34'>bono@hanna</tspan>
-<tspan class='s' x='550' y='54'>────────────────────────────────────────</tspan>
-<tspan class='k' x='550' y='74'>Role       </tspan><tspan class='v'>Software Engineer &amp; SRE @ Google</tspan>
-<tspan class='k' x='550' y='94'>Prev       </tspan><tspan class='v'>SDE II @ Amazon  (2021–2025)</tspan>
-<tspan class='k' x='550' y='114'>Earlier    </tspan><tspan class='v'>Vestaboard · Almatar · Dayra</tspan>
-<tspan class='k' x='550' y='134'>Location   </tspan><tspan class='v'>Dublin, Ireland</tspan>
-<tspan class='k' x='550' y='154'>Education  </tspan><tspan class='v'>B.Sc. Computer &amp; Systems Eng, Alexandria</tspan>
-<tspan class='k' x='550' y='194'>Languages  </tspan><tspan class='v'>Java · Kotlin · Python · TypeScript</tspan>
-<tspan class='k' x='550' y='214'>           </tspan><tspan class='v'>SQL · C# / .NET</tspan>
-<tspan class='k' x='550' y='234'>Frontend   </tspan><tspan class='v'>React · Angular</tspan>
-<tspan class='k' x='550' y='254'>Cloud      </tspan><tspan class='v'>AWS (native) · GCP · CI/CD</tspan>
-<tspan class='k' x='550' y='274'>Mobile     </tspan><tspan class='v'>Android · iOS · SDK dev</tspan>
-<tspan class='k' x='550' y='294'>Certs      </tspan><tspan class='v'>AWS Solution Architect · Stanford ML</tspan>
-<tspan class='k' x='550' y='314'>           </tspan><tspan class='v'>Google Android · iOS Developer</tspan>
-<tspan class='k' x='550' y='354'>Email      </tspan><tspan class='v'>abanoubcs@gmail.com</tspan>
-<tspan class='k' x='550' y='374'>LinkedIn   </tspan><tspan class='v'>in/abanoubmilad</tspan>
-<tspan class='k' x='550' y='394'>GitHub     </tspan><tspan class='v'>bonohanna</tspan>
-<tspan class='k' x='550' y='414'>LeetCode   </tspan><tspan class='v'>abanoubcs</tspan>
+<tspan class='s' x='550' y='54'>────────────────────────────────────────────────</tspan>
+<tspan class='k' x='550' y='74'>Google      </tspan><tspan class='v'>Software Engineer / Site Reliability Engineer · 2025</tspan>
+<tspan class='k' x='550' y='94'>Amazon      </tspan><tspan class='v'>Software Development Engineer II · 2021–2025</tspan>
+<tspan class='k' x='550' y='114'>Vestaboard  </tspan><tspan class='v'>Software Engineer · 2019–2021</tspan>
+<tspan class='k' x='550' y='134'>Almatar     </tspan><tspan class='v'>Software Engineer · 2017–2019</tspan>
+<tspan class='k' x='550' y='154'>Dayra       </tspan><tspan class='v'>Android Developer · 2015–2017</tspan>
+<tspan class='k' x='550' y='174'>Location    </tspan><tspan class='v'>Dublin, Ireland</tspan>
+<tspan class='k' x='550' y='214'>Education   </tspan><tspan class='v'>B.Sc. Computer &amp; Systems Engineering,</tspan>
+<tspan class='k' x='550' y='234'>            </tspan><tspan class='v'>Alexandria University</tspan>
+<tspan class='k' x='550' y='274'>Full-Stack  </tspan><tspan class='v'>Java · Kotlin · Python · SQL · .NET Core</tspan>
+<tspan class='k' x='550' y='294'>            </tspan><tspan class='v'>React · Angular · TypeScript · HTML · CSS</tspan>
+<tspan class='k' x='550' y='314'>Cloud       </tspan><tspan class='v'>AWS (native services) · GCP · CI/CD</tspan>
+<tspan class='k' x='550' y='334'>Mobile      </tspan><tspan class='v'>Android · iOS · SDK development</tspan>
+<tspan class='k' x='550' y='354'>Certs       </tspan><tspan class='v'>AWS Solution Architect · Google Android Developer</tspan>
+<tspan class='k' x='550' y='374'>            </tspan><tspan class='v'>iOS Developer · Stanford ML</tspan>
+<tspan class='k' x='550' y='414'>Email       </tspan><tspan class='v'>abanoubcs@gmail.com</tspan>
+<tspan class='k' x='550' y='434'>LinkedIn    </tspan><tspan class='v'>in/abanoubmilad</tspan>
+<tspan class='k' x='550' y='454'>GitHub      </tspan><tspan class='v'>bonohanna</tspan>
+<tspan class='k' x='550' y='474'>LeetCode    </tspan><tspan class='v'>abanoubcs</tspan>
 </text>
 </svg>
