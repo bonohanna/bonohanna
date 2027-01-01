@@ -1,11 +1,1 @@
-<a href="https://github.com/bonohanna">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bonohanna/bonohanna/main/dark_mode.svg">
-    <img alt="Bono Hanna — GitHub profile" src="https://raw.githubusercontent.com/bonohanna/bonohanna/main/light_mode.svg">
-  </picture>
-</a>
-
-<br/>
-
-![bonohanna's GitHub stats](https://github-readme-stats.vercel.app/api?username=bonohanna&show_icons=true&hide_border=true&theme=dark)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bonohanna&layout=compact&hide_border=true&theme=dark)
+<p align="center"><a href="https://bonohanna.github.io/tranem/"><img src="assets/tranem.webp" width="270" alt="Tranem: more than 14,000 hymns"></a><a href="https://bonohanna.github.io/paranormal/"><img src="assets/paranormal.webp" width="540" alt="Paranormal: a story game"></a><a href="https://bonohanna.github.io/engeel/"><img src="assets/engeel.webp" width="540" alt="Engeel: read and search the Bible offline"></a><a href="https://bonohanna.github.io/bostan/"><img src="assets/bostan.webp" width="270" alt="Bostan Al-Rohban: search and read offline"></a><a href="https://play.google.com/store/apps/details?id=abanoubm.ksakolyom"><img src="assets/ksakolyom.webp" width="270" alt="A Story Every Day: short Christian stories"></a><a href="https://bonohanna.github.io/dayra/"><img src="assets/dayra.webp" width="270" alt="Dayra: smart attendance tracker"></a><a href="https://play.google.com/store/apps/details?id=com.bono.lodestar"><img src="assets/smallwins.webp" width="270" alt="Small Wins: build good habits with small daily wins"></a><a href="https://play.google.com/store/apps/details?id=com.bono.mockmygps"><img src="assets/mockgps.webp" width="270" alt="Mock GPS: set any spot on the map as your phone's location"></a><a href="https://play.google.com/store/apps/details?id=com.bono.mockswipe"><img src="assets/mockswipe.webp" width="270" alt="Mock Swipe: hands-free swiping in any app"></a><a href="https://play.google.com/store/apps/details?id=com.bono.stayawake"><img src="assets/stayawake.webp" width="270" alt="Stay Awake: keep your screen on with one tap"></a></p>
